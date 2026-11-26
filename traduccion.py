@@ -151,8 +151,3 @@ TRADUCCION = {
  "Woodpecker": "Carpintero", "Worm": "Gusano", "Wrench": "Llave inglesa", "Zebra": "Cebra", "Zucchini": "Calabacín",
 }
 
-# Verificación, ninguna clase del modelo debe quedar sin traducir
-faltan = [n for n in nombres_en.values() if n not in TRADUCCION]
-print("Etiquetas traducidas", len(TRADUCCION), "| clases del modelo sin traducción", len(faltan))
-if faltan:
-    print(faltan)
